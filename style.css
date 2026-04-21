@@ -1,0 +1,535 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* <-- 'border: box-border' ki jagah yeh hota hai */
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color:white;
+    border-top: 1px solid #e5cfc3;
+    border-bottom: 1px solid #ddd;
+}
+.left{
+    font-size: 18px;
+    color: black;
+    font-family: "Playfair Display", serif;
+    letter-spacing: 5px;
+}
+.right a {
+    color:black;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+}
+.right a:hover{
+border: 1px solid black;
+color: black;
+ background-color: #f5f5f5;
+color: grey;
+}
+.hero{
+ 
+  background-image: url(humberger.jpg);
+  background-size: cover;
+  background-position: center;
+  height: 600px;
+  padding:10px 50px ;
+   position: relative; 
+  
+}
+.cornertext{
+     color: rgb(49, 48, 48);
+     font-family: "Playfair Display", serif;
+     position: absolute;
+  bottom: 10px;
+  left: 10px;
+  font-size: 30px;
+  letter-spacing: 5px;
+}
+    .content{
+ display: flex;
+  align-items: center;
+ justify-content: center;
+  padding: 60px 100px; 
+    }
+  .about-image img{
+ width: 450px;
+  height: auto;
+  border-radius: 5px;
+  }
+    
+.about-content{
+    flex: 1;
+    padding: 0 40px;
+
+}
+.about-content h2 {
+  font-size: 40px;
+  letter-spacing: 2px;
+  text-align: center;
+  margin-bottom: 50px;
+  font-family:"Playfair Display", serif ;
+}
+
+.about-content h4 {
+  text-align: center;
+  letter-spacing: 3px;
+  font-size: 20px;
+  margin: 0px 0 25px;
+}
+
+.about-content p {
+  line-height: 1.6;
+  font-size: 25px;
+}
+
+.about-content .highlite {
+  background-color: #e2dbdb;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+.light-text{
+    margin-top: 20px;
+    color: grey;
+}
+body {
+  margin: 0;
+  font-family: "Times New Roman", serif;
+  color: #333;
+}
+
+/* ===== Menu Section ===== */
+.menu-section {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 80px 100px;
+  gap: 60px;
+}
+
+.menu-content {
+  flex: 1;
+}
+
+.menu-content h2 {
+  text-align: center;
+  font-size: 50px;
+  letter-spacing: 2px;
+  margin-bottom: 50px;
+}
+
+.menu-item {
+  margin-bottom: 30px;
+}
+
+.menu-item h4 {
+  letter-spacing: 3px;
+  font-weight: normal;
+  font-size: 30px;
+}
+
+.menu-item p {
+  font-size: 18px;
+  color: #555;
+  margin-top: 5px;
+}
+
+.menu-image img {
+  width: 450px;
+  height: auto;
+  border-radius: 5px;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+  .menu-section {
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+  }
+
+  .menu-image img {
+    width: 100%;
+    margin-top: 30px;
+  }
+
+  .menu-content h2 {
+    margin-bottom: 30px;
+  }
+}
+
+
+
+.intro {
+  line-height: 1.6;
+  font-size: 25px;
+  color: #444;
+  padding-left: 20px;
+ width: 130%;
+}
+
+.address {
+  color: #406C91;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.details {
+  font-size: 14px;
+  margin-bottom: 30px;
+  color: #555;
+  width: 150%;
+}
+
+/* ===== Contact Form ===== */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.hero-section {
+  width: 100%;
+  display: flex;
+  justify-content: center; /* centers image horizontally */
+  align-items: center;
+  margin-top: 40px;
+}
+
+.hero-section img {
+  width: 70%;
+  max-width: 900px;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* ===== Contact Section ===== */
+.contact-section {
+  display: flex;
+  flex-direction: column; /* vertical stacking */
+  align-items: flex-start; /* text left aligned */
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.contact-section h1 {
+  font-size: 40px;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+  font-family: "Times New Roman", serif;
+  padding-left: 25px;
+}
+
+.intro, .address, .details {
+  font-size: 25px;
+  color: #444;
+  margin-bottom: 15px;
+  padding-left: 60px;
+}
+
+.address {
+  color: #406C91;
+  font-weight: bold;
+}
+
+/* ===== Contact Form ===== */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  width: 109%;
+  gap: 15px;
+ 
+}
+
+.contact-form input,
+.contact-form textarea {
+  border: none;
+  /* border-bottom: 1px solid #ccc; */
+  
+  padding: 10px 65px;
+  font-family: inherit;
+  font-size: 20px;
+  outline: none;
+  resize: none;
+ 
+}
+.contact-form hr{
+  margin-left: 50px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-bottom: 1px solid #000;
+}
+
+.contact-form button {
+  width: 15%;
+  border: 1px solid #e9e4e4;
+  background: transparent;
+  padding: 10px 0;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+  background-color: rgb(233, 231, 231);
+  margin-left: 50px;
+}
+
+.contact-form button:hover {
+  background-color: #868282;
+  color: white;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  font-size: 14px;
+  color: #777;
+  border-top: 1px solid #eee;
+  padding: 25px 0;
+}
+
+
+  .hero-section img {
+    width: 100%;
+  }
+
+  .contact-section {
+    margin: 40px 15px;
+  }
+
+  /* .contact-form button {
+    width: 20%;
+    background-color: rgb(233, 231, 231);
+    */
+    
+  
+  .footer{
+    background-color: rgb(238, 236, 236);
+    color: rgb(85, 84, 84);
+    font-size: 18px;
+  }
+  /* ======== Responsive Design (Mobile & Tablet) ======== */
+
+/* Tablet (992px and below) */
+@media (max-width: 992px) {
+    .content, .menu-section {
+        flex-direction: column;
+        padding: 40px 20px;
+        align-items: center;
+    }
+
+    .about-content, .menu-content {
+        padding: 20px 0;
+        text-align: center;
+    }
+
+    .about-image img, .menu-image img {
+        width: 100%;
+        max-width: 500px;
+    }
+}
+
+/* iPhone & Android (768px and below) */
+@media (max-width: 768px) {
+    .nav {
+        flex-direction: column;
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .right a {
+        margin: 0 10px;
+        font-size: 14px;
+    }
+
+    .hero {
+        height: 400px;
+    }
+
+    .cornertext {
+        font-size: 24px;
+    }
+
+    /* Fixing widths that were causing overflow */
+    .contact-section {
+        padding: 0 15px;
+        margin: 40px auto;
+    }
+
+    .intro, .details, .address {
+        width: 100% !important; /* Fixed 130% overflow */
+        padding-left: 0 !important;
+        font-size: 18px;
+        text-align: center;
+    }
+
+    .contact-section h1 {
+        padding-left: 0;
+        text-align: center;
+        width: 100%;
+    }
+
+    .contact-form {
+        width: 100% !important; /* Fixed 109% overflow */
+    }
+
+    .contact-form input, 
+    .contact-form textarea {
+        padding: 12px 15px; /* Removed large side padding */
+    }
+
+    .contact-form hr {
+        margin-left: 0;
+    }
+
+    .contact-form button {
+        width: 100%; /* Full width button on mobile */
+        margin-left: 0;
+    }
+}
+
+/* Small Screens (Below 480px) */
+@media (max-width: 480px) {
+    .about-content p {
+        font-size: 18px;
+    }
+
+    .menu-item h4 {
+        font-size: 22px;
+    }
+
+    .hero {
+        height: 300px;
+    }
+}
+  /* ======== Mobile & iPhone Fixes ======== */
+@media (max-width: 768px) {
+    
+    /* 1. Hero Section & Burger Fix */
+    .hero {
+        height: 350px; /* Height kam ki taake burger dikhe */
+        background-attachment: scroll;
+        display: flex;
+        align-items: flex-end; /* Text ko bottom par lane ke liye */
+        padding: 20px;
+    }
+
+    .cornertext {
+        position: relative; /* Absolute hataya taake text chuppe nahi */
+        bottom: 0;
+        left: 0;
+        font-size: 24px;
+        background: rgba(255,255,255,0.7); /* Thoda background taake burger par nazar aaye */
+        padding: 5px 10px;
+        width: fit-content;
+    }
+
+    /* 2. About & Contact Text Separation */
+    .contact-section {
+        padding: 40px 15px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px; /* Sab ke beech barabar gap */
+    }
+
+    .contact-section h1 {
+        margin-bottom: 10px;
+        text-align: center;
+        padding-left: 0;
+    }
+
+    /* 3. Blue Text (Address) and Black Text Fix */
+    .intro, .address, .details {
+        width: 100% !important;
+        padding-left: 0 !important;
+        margin: 10px 0 !important; /* Text ke darmiyan fasla */
+        font-size: 18px;
+        line-height: 1.4;
+        text-align: center;
+    }
+
+    .address {
+        display: block;
+        margin: 20px 0 !important; /* Blue text ke upar aur niche extra gap */
+    }
+
+    /* 4. Contact Form Fix */
+    .contact-form {
+        width: 100% !important;
+        margin-top: 20px;
+    }
+
+    .contact-form input, 
+    .contact-form textarea {
+        padding: 12px; /* Side padding kam ki */
+        font-size: 16px;
+        width: 100%;
+    }
+
+    .contact-form hr {
+        margin: 5px 0;
+        width: 100%;
+    }
+
+    .contact-form button {
+        width: 100%;
+        margin-left: 0;
+        margin-top: 10px;
+    }
+
+    /* 5. Nav Bar Fix */
+    .nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+}
+@media (max-width: 360px) {
+    .nav {
+        padding: 10px;
+    }
+    
+    .left {
+        font-size: 14px;
+        letter-spacing: 2px;
+    }
+
+    .hero {
+        height: 250px; /* Burger aur text overlap na ho isliye height kam ki */
+    }
+
+    .cornertext {
+        font-size: 18px;
+        letter-spacing: 2px;
+    }
+
+    .about-content h2, .menu-content h2 {
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    /* Contact section gich-pich fix */
+    .contact-section h1 {
+        font-size: 30px;
+        text-align: center;
+    }
+
+    .intro, .address, .details {
+        font-size: 16px; /* Text chhota kiya taake screen par fit aaye */
+        line-height: 1.4;
+    }
+
+    .contact-form input, .contact-form textarea {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    .contact-form button {
+        width: 100%;
+        font-size: 14px;
+    }
+}
